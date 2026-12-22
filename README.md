@@ -10,6 +10,8 @@ I'm a native speaker of Arabic and English, and several of my projects are built
 
 **[Jawab](https://github.com/KinanMaarrawi/jawab)**: search the Quran by meaning in English or Arabic. You get a short reading of passages chosen to answer your question, and the interface is fully right-to-left in Arabic. *Python, FastAPI, sentence embeddings, React*
 
+**[dev-squad](https://github.com/KinanMaarrawi/dev-squad)**: runs Claude Code and Antigravity side by side on one repo, and warns when they're about to edit the same files. No runtime dependencies. TypeScript, Node.js, MCP, tmux
+
 **[inbox-triage](https://github.com/KinanMaarrawi/inbox-triage)**: an AI email assistant that sorts Gmail and sends Telegram alerts. It is built so that a malicious email can't make it send, forward or delete anything, and tests enforce that. *JavaScript, Google Apps Script, Gemini, GitHub Actions*
 
 **[terra-tui](https://github.com/KinanMaarrawi/terra-tui)**: an infinite, seeded terrain explorer for the terminal, packaged on the AUR. *Haskell, brick*
